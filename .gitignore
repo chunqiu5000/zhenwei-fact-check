@@ -1,0 +1,20 @@
+# Secrets — never commit
+.env
+.env.*
+*.key
+*.pem
+credentials*
+*secret*
+*token*
+
+# Personal data
+data/
+*.db
+*.sqlite*
+history/
+exports/
+
+# Tooling
+node_modules/
+dist/
+.DS_Store
